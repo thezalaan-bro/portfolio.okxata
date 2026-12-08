@@ -1,18 +1,24 @@
 import { Link } from 'react-router-dom'
 import { BookOpen, FileText, GraduationCap, Bell, ArrowRight } from 'lucide-react'
+import logo from '../assets/logo.jpg'
 
 export default function Home() {
   return (
     <div>
-      {/* Hero */}
+      {/* Hero Section */}
       <section className="bg-gradient-to-b from-light-blue to-background py-16 md:py-24">
         <div className="container-app text-center">
+          <img 
+            src={logo} 
+            alt="NOTE OF MU" 
+            className="h-20 mx-auto mb-6 object-contain"
+          />
           <h1 className="text-3xl md:text-5xl font-bold text-navy mb-4">
             Your Complete Engineering Learning Hub
           </h1>
           <p className="text-lg text-secondary-text max-w-2xl mx-auto mb-8">
             Access engineering notes, previous year questions, syllabus, academic notices
-            and study materials — all in one place.
+            and study materials — all in one place for Mid-West University.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -49,7 +55,7 @@ export default function Home() {
             <FeatureCard
               icon={<FileText className="w-6 h-6 text-primary" />}
               title="Past Questions"
-              description="Previous year questions with Old & New Syllabus support from 2083 BS onwards."
+              description="Previous year questions with Old & New Syllabus support."
               to="/past-questions"
             />
             <FeatureCard
@@ -61,7 +67,7 @@ export default function Home() {
             <FeatureCard
               icon={<Bell className="w-6 h-6 text-primary" />}
               title="Notices"
-              description="Examination routines, results, academic calendars and important announcements."
+              description="Examination routines, results and important academic announcements."
               to="/notices"
             />
           </div>
@@ -75,8 +81,14 @@ export default function Home() {
             Engineering Branches
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
-            <BranchCard title="Civil Engineering" description="Old & New Syllabus support" />
-            <BranchCard title="Computer Engineering" description="Old & New Syllabus support" />
+            <BranchCard 
+              title="Civil Engineering" 
+              description="Old Syllabus + New Syllabus" 
+            />
+            <BranchCard 
+              title="Computer Engineering" 
+              description="Old Syllabus + New Syllabus" 
+            />
           </div>
         </div>
       </section>

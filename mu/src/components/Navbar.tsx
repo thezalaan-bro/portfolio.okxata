@@ -1,6 +1,7 @@
 import { Link, NavLink } from 'react-router-dom'
-import { BookOpen, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
+import logo from '../assets/logo.jpg'
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
@@ -18,8 +19,12 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 font-bold text-navy text-lg">
-            <BookOpen className="w-6 h-6 text-primary" />
-            <span>NOTE OF MU</span>
+            <img 
+              src={logo} 
+              alt="NOTE OF MU Logo" 
+              className="h-10 w-auto object-contain"
+            />
+            <span className="hidden sm:inline">NOTE OF MU</span>
           </Link>
 
           {/* Desktop Nav */}
