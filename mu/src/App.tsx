@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout'
 import Home from './pages/Home'
 import Login from './pages/Login'
@@ -10,7 +10,7 @@ import Materials from './pages/admin/Materials'
 
 function App() {
   return (
-    <BrowserRouter basename="/mu">
+    <HashRouter>
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<Home />} />
@@ -23,12 +23,12 @@ function App() {
           <Route path="/about" element={<div className="container-app py-12">About page coming soon</div>} />
           <Route path="/dashboard" element={<div className="container-app py-12">Student Dashboard coming soon</div>} />
 
-          {/* Admin Routes */}
+          {/* Admin */}
           <Route path="/admin" element={<Admin />} />
           <Route path="/admin/materials" element={<Materials />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
