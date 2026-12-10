@@ -6,6 +6,7 @@ import Register from './pages/Register'
 import Notes from './pages/Notes'
 import PastQuestions from './pages/PastQuestions'
 import Admin from './pages/Admin'
+import Materials from './pages/admin/Materials'
 
 function App() {
   return (
@@ -21,9 +22,10 @@ function App() {
           <Route path="/notices" element={<div className="container-app py-12">Notices page coming soon</div>} />
           <Route path="/about" element={<div className="container-app py-12">About page coming soon</div>} />
           <Route path="/dashboard" element={<div className="container-app py-12">Student Dashboard coming soon</div>} />
-          
-          {/* Admin */}
+
+          {/* Admin Routes */}
           <Route path="/admin" element={<Admin />} />
+          <Route path="/admin/materials" element={<Materials />} />
         </Route>
       </Routes>
     </BrowserRouter>
